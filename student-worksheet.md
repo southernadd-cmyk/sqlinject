@@ -13,6 +13,10 @@ Open https://southernadd-cmyk.github.io/sqlinject/ and wait for the local databa
 | 7. Count products | Count and SQL function |
 | 8. Link orders to products | Two order rows and matching field |
 
+| 9. Confidentiality scenario | Public and restricted fields compared |
+| 10. Integrity scenario | Original and modified prices |
+| 11. Availability scenario | Record counts before loss, after loss and after recovery |
+
 ## Review
 
 1. What is SQL injection?
