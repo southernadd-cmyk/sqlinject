@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SQL Injection Lab | Byte Shop</title><link rel="stylesheet" href="style.css"><script defer src="vendor/sql-wasm.js"></script><script defer src="app.js"></script></head><body>
+<header><strong>BYTE SHOP</strong><span>SQL Injection Lab · classroom edition</span></header>
+<main><aside class="notice">Practice environment: all data is fictional and runs locally in your browser. Never enter real credentials.</aside>
+<h1>Explore the database behind a shop</h1><p>Compare how ordinary input is handled when SQL is assembled as text and when parameters are bound separately.</p>
+<div class="controls"><label for="mode">Query mode</label><select id="mode"><option value="safe">Parameterised</option><option value="demo">Unsafe construction (local demonstration)</option></select><button id="reset" disabled>Reset database</button></div>
+<p id="status" role="status">Loading local database…</p>
+<div class="panels"><section><h2>Product search</h2><form id="search"><label for="term">Product name</label><input id="term" value="Keyboard" required><button disabled>Search</button></form><div id="products"></div></section>
+<section><h2>Demo login</h2><p>Practice account: student / classroom</p><form id="login"><label for="user">Username</label><input id="user" autocomplete="off" required><label for="pass">Practice password</label><input id="pass" type="password" autocomplete="off" required><button disabled>Sign in</button></form><p id="loginresult" role="status"></p></section></div>
+<section><h2>Query inspector</h2><pre id="query">Run a search or login to inspect the query.</pre><p id="explanation">Parameters keep data separate from SQL instructions.</p></section>
+<section><h2>Classroom investigation</h2><ol><li>Search for Keyboard in both modes. Compare the displayed SQL.</li><li>Search for the product O'Brien Notebook. Explain why punctuation behaves differently between modes.</li><li>Sign in using the fictional practice account and compare both query modes.</li><li>Explain why parameterisation is preferable to constructing SQL with raw text.</li></ol></section>
+</main><footer>Local SQLite educational demonstration · no server-side database</footer></body></html>
