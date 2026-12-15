@@ -8,7 +8,7 @@ A browser-only educational lab for exploring SQL queries and comparing unsafe st
 - [Student worksheet](student-worksheet.md)
 - [Teacher answer sheet](teacher-answers.md)
 
-Eight tracked activities cover product search, apostrophes, parameterised queries, fictional login, schema inspection, COUNT and JOIN. The default mode is parameterised. The intentionally unsafe comparison uses only a disposable browser-local SQLite database. Progress is stored in localStorage and is not assessment-grade evidence.
+Eleven tracked activities cover product search, apostrophes, parameterised queries, fictional login, schema inspection, COUNT and JOIN, plus isolated confidentiality, integrity and availability impact demonstrations. The default mode is parameterised. The intentionally unsafe comparison uses only a disposable browser-local SQLite database. Progress is stored in localStorage and is not assessment-grade evidence.
 
 ## Deployment
 
