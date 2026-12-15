@@ -11,6 +11,10 @@ All records are fictional; the entire database runs inside the browser. Reset th
 7. Four products; COUNT(*) counts rows.
 8. Order 1: Keyboard, quantity 2; order 2: Mouse, quantity 3. orders.product_id matches products.id.
 
+9. Public view returns names and prices; excessive access reveals internal notes. Use access controls and explicit columns.
+10. Keyboard price changes from 24.99 to 0 in the disposable copy. Least privilege can prevent an account from writing.
+11. Two records become zero, then two after recovery. Backups aid recovery; restricted permissions reduce risk.
+
 ## Review answers
 
 SQL injection is unintended interpretation of input as SQL instructions. Concatenation mixes data with code; parameter binding separates them. Generic client-facing errors avoid exposing internals. Least privilege restricts the database operations an account can perform. Real authentication requires server-side verification, appropriate salted password hashing and independent authorisation; this browser-only demo provides none of those guarantees.
