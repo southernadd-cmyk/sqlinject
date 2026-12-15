@@ -20,6 +20,9 @@ jobs:
           cp *.html *.css app.js compat.js lesson.js site/
           cp node_modules/sql.js/dist/sql-wasm.js node_modules/sql.js/dist/sql-wasm.wasm site/vendor/
           cp node_modules/sql.js/LICENSE site/vendor/sql.js-LICENSE
+      - run: python3 -m venv /tmp/worksheet-env
+      - run: /tmp/worksheet-env/bin/pip install python-docx==1.2.0
+      - run: /tmp/worksheet-env/bin/python scripts/build_worksheet.py site/Byte_Shop_SQL_Injection_Worksheet.docx
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
